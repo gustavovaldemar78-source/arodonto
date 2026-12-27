@@ -1,0 +1,126 @@
+:root {
+  /* Core palette — exact BrightSmile fidelity (Light mode default) */
+  --color-primary: #186cf0;
+  --color-primary-alt: #1468f0;
+  --color-primary-hover: #1059d1;
+  --color-primary-active: #0c4ab3;
+  --color-primary-text-soft: #0f52ba;
+
+  --color-navy: #071333;
+  --color-navy-soft: #1c2947;
+  --color-text-body: #5f6b7a;
+  --color-text-muted: #8e98a8;
+
+  /* Surfaces */
+  --color-bg-white: #ffffff;
+  --color-bg-ice: #f4f8ff;
+  --color-bg-ice-soft: #f8fbff;
+  --color-tint-blue: #eef6ff;
+  --color-tint-blue-border: #d9eaff;
+  --color-blob-blue: #e8f4fc;
+  --color-track: #eaf2fc;
+
+  /* Borders & dividers */
+  --color-border: #e3ebf5;
+  --color-border-strong: #d3e1f2;
+  --color-divider: #dce8f7;
+  --color-surface-card: #ffffff;
+  --color-surface-nav: rgba(255, 255, 255, 0.94);
+  --color-surface-nav-scrolled: rgba(255, 255, 255, 0.98);
+  --color-surface-glass: rgba(255, 255, 255, 0.94);
+  --color-topbar-text: #4e5d70;
+  --color-subtle-line: #edf3fa;
+  --color-subtle-card-border: #e6eef8;
+  --color-cta-dark-bg: #080b12;
+
+  /* AR Odontologia brand accents */
+  --ar-cyan: #02b8bf;
+  --ar-blue: #1990ce;
+  --ar-green: #07bc83;
+  --color-emergency: #e11d48;
+  --color-emergency-bg: #fff1f2;
+  --color-emergency-border: #ffe4e6;
+  --color-emergency-text: #be123c;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Layout */
+  --container-max: 1200px;
+  --container-px: 24px;
+  --gutter: 24px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-2xl: 20px;
+  --radius-pill: 9999px;
+
+  /* Elevation */
+  --shadow-card: 0 22px 54px -14px rgba(7, 19, 51, 0.09), 0 4px 16px -4px rgba(24, 108, 240, 0.06);
+  --shadow-float: 0 14px 36px -10px rgba(7, 19, 51, 0.11), 0 2px 10px rgba(24, 108, 240, 0.06);
+  --shadow-btn: 0 10px 22px -6px rgba(24, 108, 240, 0.36);
+  --shadow-btn-hover: 0 12px 26px -6px rgba(16, 89, 209, 0.44);
+  --shadow-soft: 0 10px 30px -12px rgba(7, 19, 51, 0.06);
+
+  /* Motion — Emil Kowalski curves (strong custom eases, never ease-in) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --dur-press: 130ms;
+  --dur-fast: 170ms;
+  --dur-ui: 220ms;
+  --dur-modal: 280ms;
+  --dur-reveal: 720ms;
+}
+
+/* =========================================================
+   DARK THEME — Deep charcoal graphite palette
+   ========================================================= */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --color-primary: #3b82f6;
+  --color-primary-alt: #3b82f6;
+  --color-primary-hover: #2563eb;
+  --color-primary-active: #1d4ed8;
+  --color-primary-text-soft: #7cb1ff;
+
+  --color-navy: #f1f5fb;
+  --color-navy-soft: #d2ddee;
+  --color-text-body: #9db0cc;
+  --color-text-muted: #768ba8;
+
+  --color-bg-white: #171717;
+  --color-bg-ice: #202020;
+  --color-bg-ice-soft: #1c1c1c;
+  --color-tint-blue: rgba(59, 130, 246, 0.14);
+  --color-tint-blue-border: rgba(96, 165, 250, 0.25);
+  --color-blob-blue: #252525;
+  --color-track: #2b2b2b;
+
+  --color-border: #303030;
+  --color-border-strong: #414141;
+  --color-divider: #343434;
+  --color-surface-card: #202020;
+  --color-surface-nav: rgba(23, 23, 23, 0.9);
+  --color-surface-nav-scrolled: rgba(23, 23, 23, 0.96);
+  --color-surface-glass: rgba(32, 32, 32, 0.92);
+  --color-topbar-text: #a9bbd4;
+  --color-subtle-line: #2a2a2a;
+  --color-subtle-card-border: #333333;
+  --color-cta-dark-bg: #101010;
+
+  --color-emergency-bg: rgba(225, 29, 72, 0.16);
+  --color-emergency-border: rgba(244, 63, 94, 0.34);
+  --color-emergency-text: #fda4af;
+
+  --shadow-card: 0 24px 60px -16px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.04);
+  --shadow-float: 0 16px 40px -12px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  --shadow-btn: 0 10px 24px -6px rgba(37, 99, 235, 0.45);
+  --shadow-btn-hover: 0 14px 28px -6px rgba(59, 130, 246, 0.55);
+  --shadow-soft: 0 12px 30px -12px rgba(0, 0, 0, 0.45);
+}
